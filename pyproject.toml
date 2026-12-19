@@ -1,0 +1,20 @@
+[project]
+name = "3-text-summarization"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Vinay Kumar Mahto", email = "vinay01mahto@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+3-text-summarization = "_3_text_summarization:main"
+
+[tool.uv.build-backend]
+module-name = "_3_text_summarization"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
